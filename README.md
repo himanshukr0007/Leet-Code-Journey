@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0049-group-anagrams) |
 | [0065-valid-number](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0065-valid-number) |
 | [0068-text-justification](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0068-text-justification) |
+| [0087-scramble-string](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0115-distinct-subsequences) |
 ## Trie
 |  |
@@ -76,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0070-climbing-stairs) |
 | [0085-maximal-rectangle](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0085-maximal-rectangle) |
+| [0087-scramble-string](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0087-scramble-string) |
 | [0115-distinct-subsequences](https://github.com/himanshukr0007/Leet-Code-Journey/tree/master/0115-distinct-subsequences) |
 ## Matrix
 |  |
